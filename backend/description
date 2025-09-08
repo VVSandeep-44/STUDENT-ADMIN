@@ -1,0 +1,12 @@
+backend/
+├── models/
+│   ├── User.js
+│   └── Announcement.js
+├── routes/
+│   ├── auth.js
+│   ├── announcements.js
+│   └── admin.js
+├── middleware/
+│   └── auth.js
+├── .env
+├── server.js
